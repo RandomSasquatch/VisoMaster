@@ -3,7 +3,7 @@
 numpy==1.26.4
 opencv-python==4.10.0.84
 scikit-image==0.21.0
-pillow==9.5.0
+pillow==12.3.0
 onnx==1.16.1
 protobuf==4.23.2
 psutil==6.0.0
